@@ -9,9 +9,9 @@ import { Footer, Navbar, Rail } from "@/components/Chrome";
 import { ScrollEffects } from "@/components/Motion";
 import ChatBot from "@/components/ChatBot";
 import { JsonLd } from "@/components/Ui";
-import { site, socials } from "@/lib/site";
+import { services, site, socials } from "@/lib/site";
 
-export const metadata: Metadata = { metadataBase: new URL(site.url), title: "AutoJukti", other: { "google-adsense-account": "ca-pub-1321115196335980" } };
+export const metadata: Metadata = { metadataBase: new URL(site.url), title: "AutoJukti", description: site.about, keywords: ["AI automation agency Bangladesh", "lead gen automation", "Facebook automation", "Messenger automation", "website automation system", "email automation", "AutoJukti"], authors: [{ name: "AutoJukti", url: site.url }], creator: "AutoJukti", publisher: "AutoJukti", other: { "google-adsense-account": "ca-pub-1321115196335980" } };
 export const viewport: Viewport = { themeColor: "#0B1220" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -27,8 +27,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ScrollEffects />
         <ChatBot />
         <JsonLd data={{ "@context": "https://schema.org", "@graph": [
-          { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: site.url, logo: `${site.url}/brand/icon-square.png`, email: site.email, slogan: site.tagline, sameAs: socials.filter((s) => s.url).map((s) => s.url) },
-          { "@type": "WebSite", name: site.name, url: site.url, publisher: { "@id": `${site.url}/#org` } },
+          { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: site.url, logo: `${site.url}/brand/icon-square.png`, image: `${site.url}/og.png`, description: site.about, email: site.email, slogan: site.tagline, areaServed: ["Bangladesh", "Worldwide"], knowsAbout: services.map((s) => s.name), contactPoint: [{ "@type": "ContactPoint", contactType: "customer support", email: "support@autojukti.com", url: site.messengerUrl, availableLanguage: ["en", "bn"] }], sameAs: socials.filter((s) => s.url).map((s) => s.url) },
+          { "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, url: site.url, description: site.about, inLanguage: "en", publisher: { "@id": `${site.url}/#org` } },
         ] }} />
       </body>
     </html>

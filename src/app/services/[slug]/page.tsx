@@ -81,7 +81,7 @@ export default async function ServicePage({ params }: P) {
         </div>
       </section>
       <CtaOrb />
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "Service", name: s.name, description: s.short, url: `${site.url}/services/${s.slug}`, areaServed: "Bangladesh", provider: { "@type": "Organization", name: site.name, url: site.url } }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "Service", name: s.name, serviceType: s.name, description: s.short, url: `${site.url}/services/${s.slug}`, areaServed: ["Bangladesh", "Worldwide"], availableLanguage: ["en", "bn"], provider: { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: site.url } }} />
     </>
   );
 }

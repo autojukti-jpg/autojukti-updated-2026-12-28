@@ -12,7 +12,7 @@ export const generateStaticParams = () => getPosts().map((p) => ({ slug: p.slug 
 export async function generateMetadata({ params }: P) {
   const { slug } = await params;
   const p = getPosts().find((x) => x.slug === slug)!;
-  return meta(`${p.title} — AutoJukti`, p.description, `/blog/${p.slug}`);
+  const m = meta(`${p.title} — AutoJukti`, p.description, `/blog/${p.slug}`); return { ...m, authors: [{ name: p.author }], openGraph: { ...m.openGraph, type: "article", publishedTime: p.date, modifiedTime: p.date, authors: [p.author], section: p.category } };
 }
 
 export default async function PostPage({ params }: P) {
@@ -56,7 +56,7 @@ export default async function PostPage({ params }: P) {
           <div className="grid gap-5 md:grid-cols-3">{related.map((r) => <PostCard key={r.slug} post={r} />)}</div>
         </div>
       </article>
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "BlogPosting", headline: p.title, description: p.description, datePublished: p.date, dateModified: p.date, mainEntityOfPage: url, image: `${site.url}${p.cover || "/og.png"}`, articleSection: p.category, author: { "@type": "Person", name: p.author }, publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: `${site.url}/brand/icon-square.png` } } }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "BlogPosting", headline: p.title, description: p.description, datePublished: p.date, dateModified: p.date, mainEntityOfPage: url, image: `${site.url}${p.cover || "/og.png"}`, articleSection: p.category, author: { "@type": "Person", name: p.author }, inLanguage: "en", publisher: { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, logo: { "@type": "ImageObject", url: `${site.url}/brand/icon-square.png` } } }} />
     </>
   );
 }

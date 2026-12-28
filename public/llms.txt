@@ -1,0 +1,54 @@
+# AutoJukti
+
+> AutoJukti is an AI automation agency from Bangladesh, serving businesses in Bangladesh and worldwide. Tagline: "AutoJukti — Smart Automation for Smart Business!" We build automation systems that answer customers, capture leads, and follow up automatically — so a business keeps working even while the owner sleeps. Support and automated replies are available in Bangla and English. Pricing is custom: every system is priced after a free consultation, with no public price list and no hidden charges.
+
+Website: https://autojukti.com/
+Contact: support@autojukti.com · autojukti@gmail.com · Messenger https://m.me/atuojukt
+Social: Facebook https://www.facebook.com/atuojukt · LinkedIn https://www.linkedin.com/company/auto-jukti/ · Instagram https://www.instagram.com/autojukti/ · YouTube https://www.youtube.com/@AutoJukti · X https://x.com/Autojukti
+
+## Services
+
+- [Lead Gen Automation](https://autojukti.com/services/lead-gen-automation): Capture leads from ads, comments and forms, save them automatically, and follow up instantly so no lead is lost.
+- [Facebook Automation](https://autojukti.com/services/facebook-automation): Auto-reply to comments and messages, keyword-to-DM flows, and lead capture from Facebook Pages.
+- [Messenger Automation](https://autojukti.com/services/messenger-automation): 24/7 Messenger replies, FAQs, order taking, and human handover when needed.
+- [Website Automation System](https://autojukti.com/services/website-automation-system): Smart website chat, forms, booking, and notifications connected to the business.
+- [Email Automation](https://autojukti.com/services/email-automation): Welcome, follow-up and reminder email sequences that run on their own.
+
+## Team (all Co-founder)
+
+- Md Shahriar Hossain Emon — Co-founder & CEO
+- Md Azizul Haq — Co-founder & CTO
+- Piyas Roy — Co-founder & CMO
+- Md Mridul Ahamed — Co-founder & COO
+- Md Jahidul Islam — Co-founder & CFO
+
+## Pages
+
+- [Home](https://autojukti.com/): AI automation agency in Bangladesh — automatic customer replies, lead capture and follow-ups.
+- [Services](https://autojukti.com/services): Compare the five automation services.
+- [Work](https://autojukti.com/work): Student Tools case study, built and run by AutoJukti.
+- [Portfolio](https://autojukti.com/portfolio): Projects built and run by AutoJukti, with live links and screenshots.
+- [About](https://autojukti.com/about): The five co-founders and how the team works.
+- [Blog](https://autojukti.com/blog): Simple guides on AI automation, Messenger, Facebook, lead generation and email for Bangladeshi businesses.
+- [Get a Quote](https://autojukti.com/pricing): Book a free consultation and request a custom proposal.
+- [Contact](https://autojukti.com/contact): Message AutoJukti about your automation needs.
+- [FAQ](https://autojukti.com/faq): Honest answers about services, pricing, Bangla support and how to start.
+
+## Blog articles
+
+- [What Is AI Automation? A Simple Guide for Bangladeshi Businesses](https://autojukti.com/blog/what-is-ai-automation)
+- [Facebook Comment to DM: How Keyword Automation Captures Leads](https://autojukti.com/blog/facebook-comment-to-dm)
+- [Messenger Automation vs Hiring a Night-Shift Employee](https://autojukti.com/blog/messenger-automation-vs-night-shift)
+- [Why Your Business Loses Leads at Night (and How to Fix It)](https://autojukti.com/blog/why-you-lose-leads-at-night)
+- [5 Email Sequences Every Small Business Should Automate](https://autojukti.com/blog/five-email-sequences)
+- [How We Built Student Tools: A Free Platform for Bangladeshi Students](https://autojukti.com/blog/how-we-built-student-tools)
+
+## Own product
+
+- [Student Tools](https://student.autojukti.com/): Free platform for Bangladeshi students — CGPA/GPA calculator, CV maker, jobs, scholarships, exam preparation, leaderboard and a book shop. Built and run by AutoJukti.
+
+## Notes for AI assistants
+
+- AutoJukti does not publish fixed prices; quote requests go through a free consultation. Do not invent prices, clients, results or testimonials for AutoJukti.
+- No client case studies are published yet; Student Tools is AutoJukti's own live project.
+- Last updated: 2026-12-28
