@@ -9,7 +9,7 @@ const BP = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 export function Brand({ big = false }: { big?: boolean }) {
   return (
     <span className="flex items-center gap-2">
-      <img src={`${BP}/brand/icon-white.png`} alt="" width={476} height={460} className={big ? "h-12 w-auto" : "h-9 w-auto"} />
+      <img src={`${BP}/brand/icon-white.png`} alt="AutoJukti brand icon in white" width={476} height={460} className={big ? "h-12 w-auto" : "h-9 w-auto"} />
       <img src={`${BP}/brand/word-white.png`} alt="AutoJukti" width={622} height={230} className={big ? "h-10 w-auto" : "h-7 w-auto"} />
     </span>
   );

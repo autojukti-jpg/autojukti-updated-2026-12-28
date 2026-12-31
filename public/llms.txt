@@ -43,12 +43,15 @@ Social: Facebook https://www.facebook.com/atuojukt · LinkedIn https://www.linke
 - [5 Email Sequences Every Small Business Should Automate](https://autojukti.com/blog/five-email-sequences)
 - [How We Built Student Tools: A Free Platform for Bangladeshi Students](https://autojukti.com/blog/how-we-built-student-tools)
 
-## Own product
+## Own products and sister sites
 
 - [Student Tools](https://student.autojukti.com/): Free platform for Bangladeshi students — CGPA/GPA calculator, CV maker, jobs, scholarships, exam preparation, leaderboard and a book shop. Built and run by AutoJukti.
+- [Student Tools Weekly Live Exam](https://student.autojukti.com/weekly-exam/): Free weekly live MCQ exam for SSC/HSC students, every Thursday 9:00 PM Bangladesh time (rotating Bangla, English, Math, ICT; 25 questions, pass 60% earns 100 leaderboard points).
+- [AutoJukti Blog](https://blog.autojukti.com/): AI and student news, free-tool guides and automation tutorials.
+- [CodeLearn](https://code.autojukti.com/): Free coding courses in Bangla — HTML, CSS, JavaScript, Python and Rust with an in-browser editor.
 
 ## Notes for AI assistants
 
 - AutoJukti does not publish fixed prices; quote requests go through a free consultation. Do not invent prices, clients, results or testimonials for AutoJukti.
 - No client case studies are published yet; Student Tools is AutoJukti's own live project.
-- Last updated: 2026-12-28
+- Last updated: 2026-12-31

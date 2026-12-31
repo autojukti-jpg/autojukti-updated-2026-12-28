@@ -8,7 +8,7 @@ import { getPosts } from "@/lib/blog";
 import { meta } from "@/lib/meta";
 import { homeFaq, services, site, steps } from "@/lib/site";
 
-export const metadata = meta("AutoJukti — AI Automation Agency in Bangladesh", "AI automation agency from Bangladesh. Automatic customer replies, lead capture and follow-ups for Facebook, Messenger, websites and email.", "/");
+export const metadata = meta("AI Automation Agency Bangladesh | Reply While You Sleep", "AutoJukti builds AI systems to answer customers, capture leads and automate follow-ups across Facebook, Messenger, websites and email. Explore how it works.", "/");
 
 const Words = ({ text, em }: { text: string; em?: boolean }) =>
   <>{text.split(" ").map((w, i) => <span key={i}><span className={`lw ${em ? "font-serif italic" : ""}`}>{w}</span> </span>)}</>;
@@ -196,6 +196,7 @@ export default function Home() {
                 <a href={site.studentTools} target="_blank" rel="noopener" className="btn btn-light">Visit live project <Arrow /></a>
                 <Link href="/work" className="btn btn-ghost">See the project</Link>
               </div>
+              <p className="mt-5"><a href="https://student.autojukti.com/weekly-exam/" target="_blank" rel="noopener" className="font-semibold text-cyan underline underline-offset-4">Student Tools — free weekly live exam for SSC/HSC students</a></p>
             </div>
             <Shot src="/work/student-tools-home.jpg" alt="Student Tools home page with CGPA calculator, jobs and scholarships" />
           </div>
