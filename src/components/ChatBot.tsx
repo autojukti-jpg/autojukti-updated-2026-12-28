@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 const BOT_WEBHOOK =
   process.env.NEXT_PUBLIC_CHAT_BOT_WEBHOOK ??
   "https://n8n-f2ty.srv1670697.hstgr.cloud/webhook/autojukti-bot";
-const MESSENGER = "https://m.me/atuojukt";
+const MESSENGER = "https://m.me/61598056629935";
 const BOT_ENABLED = BOT_WEBHOOK !== "";
 
 type Msg = { role: "user" | "assistant"; content: string };
