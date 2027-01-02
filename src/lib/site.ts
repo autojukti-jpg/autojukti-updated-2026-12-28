@@ -5,7 +5,7 @@ export const site = {
   tagline: "AutoJukti — Smart Automation for Smart Business!",
   email: "autojukti@gmail.com",
   // নিচের দুইটা দিলে "DM Us Now" সরাসরি Messenger-এ যাবে এবং WhatsApp button দেখাবে।
-  messengerUrl: "https://m.me/atuojukt",
+  messengerUrl: "https://m.me/61598056629935",
   whatsappNumber: "", // e.g. "8801XXXXXXXXX" (country code সহ, + ছাড়া)
   studentTools: "https://student.autojukti.com/",
   about:
@@ -16,7 +16,7 @@ export const site = {
 
 // url খালি থাকলে নামটা দেখাবে কিন্তু click হবে না।
 export const socials = [
-  { name: "Facebook", short: "f", url: "https://www.facebook.com/atuojukt" },
+  { name: "Facebook", short: "f", url: "https://www.facebook.com/profile.php?id=61598056629935" },
   { name: "LinkedIn", short: "in", url: "https://www.linkedin.com/company/auto-jukti/" },
   { name: "Instagram", short: "ig", url: "https://www.instagram.com/autojukti/" },
   { name: "YouTube", short: "yt", url: "https://www.youtube.com/@AutoJukti" },
